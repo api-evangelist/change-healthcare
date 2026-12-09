@@ -109,22 +109,23 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.changehealthcare.com)
+- [Support](https://business.optum.com/en/support/portals.html)
 - [Terms of service](https://www.optum.com/en/terms-of-use.html)
 - [Privacy policy](https://www.optum.com/en/privacy-policy.html)
 - [Status](https://status.changehealthcare.com)
 
 ## API Evangelist rating
 
-**Kin Score 28.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 31.6 |
-| Developer ergonomics | 38.1 |
-| Access clarity | 34.2 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 27.7 |
 
 **Agent readiness 2.5** — human-only
 
@@ -149,8 +150,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Insurance
+**Regulatory alignment 11.4** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/change-healthcare/](https://apis.io/providers/change-healthcare/).
 
