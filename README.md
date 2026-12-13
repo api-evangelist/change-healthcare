@@ -80,10 +80,11 @@ Everything profiled for Change Healthcare is published on APIs.io rather than in
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Change Healthcare Authentication](https://apis.io/security/change-healthcare/change-healthcare-authentication/)
 - [Change Healthcare Domain Security](https://apis.io/security/change-healthcare/change-healthcare-domain-security/)
 
 #### Plans and pricing (1)
@@ -108,7 +109,8 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.changehealthcare.com)
+- [Website](https://business.optum.com)
+- [Getting started](https://developer.optum.com/apitools/docs/getting-started)
 - [Support](https://business.optum.com/en/support/portals.html)
 - [Terms of service](https://www.optum.com/en/terms-of-use.html)
 - [Privacy policy](https://www.optum.com/en/privacy-policy.html)
