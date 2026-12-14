@@ -80,12 +80,31 @@ Everything profiled for Change Healthcare is published on APIs.io rather than in
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Change Healthcare Context](https://apis.io/jsonld/change-healthcare/change-healthcare-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Change Healthcare API Rules](https://apis.io/rules/change-healthcare/change-healthcare-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Change Healthcare Authentication](https://apis.io/security/change-healthcare/change-healthcare-authentication/)
 - [Change Healthcare Domain Security](https://apis.io/security/change-healthcare/change-healthcare-domain-security/)
+- [Change Healthcare Vulnerability Disclosure](https://apis.io/security/change-healthcare/change-healthcare-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Change Healthcare Scopes](https://apis.io/scopes/change-healthcare/change-healthcare-scopes/)
 
 #### Plans and pricing (1)
 
@@ -111,7 +130,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://business.optum.com)
 - [Getting started](https://developer.optum.com/apitools/docs/getting-started)
+- [API reference](https://developer.optum.com/billing/reference)
 - [Support](https://business.optum.com/en/support/portals.html)
+- [Security](https://community.optum.com/HigherLogic/Security/OIDC/SignIn.aspx?ReturnUrl=https%3a%2f%2fcommunity.optum.com%2fhome)
 - [Terms of service](https://www.optum.com/en/terms-of-use.html)
 - [Privacy policy](https://www.optum.com/en/privacy-policy.html)
 - [Status](https://status.changehealthcare.com)
